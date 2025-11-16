@@ -1,0 +1,39 @@
+@import 'vars';
+.hero {
+  display: flex;
+  align-items: center;
+  border-radius: 24px;
+
+  &__content {
+    padding-bottom: 190px;
+  }
+
+  &__title {
+    letter-spacing: 0px;
+    font-family: $font-bold;
+    font-size: 80px;
+    margin: 0 0 60px 0;
+  }
+
+  &__desc {
+    font-size: 25px;
+    line-height: 130%;
+    margin: 0px 0px 67px 0px;
+  }
+
+  &__cta {
+    text-decoration: none;
+    padding: 22px 56px;
+    background-color: $color-secondary;
+    color: $color-primary;
+    border: none;
+    border-radius: 5px;
+    font-size: 30px;
+
+    &:hover {
+      background: $color-accent-hover;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 14px rgba(0, 0, 0, 0.25);
+    }
+  }
+}

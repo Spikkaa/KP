@@ -1,0 +1,42 @@
+@import 'vars';
+
+.footer {
+  background-color: $color-primary;
+  margin-bottom: 30px;
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+
+    &-img {
+      width: 250px;
+      height: 160px;
+    }
+  }
+
+  &__nav-list {
+    display: flex;
+    gap: 7.375rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+  }
+
+  &__nav-item a {
+    text-decoration: none;
+    color: $color-white;
+    font-size: 1.5625rem;
+    transition: color $transition-base;
+
+    &:hover {
+      color: $color-secondary;
+    }
+  }
+}

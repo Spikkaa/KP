@@ -1,0 +1,56 @@
+@import 'vars';
+
+.section__title {
+  align-self: flex-start;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 46px;
+}
+
+.popular {
+  &__card {
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    background: $color-primary;
+    border-radius: 16px;
+    padding: 30px 98px 28px;
+    box-shadow: 0 10px 30px rgba(201, 201, 201, 0.20);
+  }
+
+  &__image {
+    border-radius: 12px;
+    margin-bottom: 25px;
+  }
+
+  &__btn {
+    align-self: center;
+    width: 96%;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    background: $color-accent;
+    color: $color-primary;
+    border-radius: 5px;
+    font-size: 25px;
+
+    &:active {
+      transform: translateY(1px);
+    }
+
+    &:hover {
+      background-color: #7e76ff;
+    }
+  }
+}
+
+.best-movie {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 219px;
+
+  &__title {
+    align-self: start;
+  }
+}
